@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\juan.lopeza\\Desktop\\ASP_Plantilla\\Plantilla_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88EA942D-2B5E-4933-943B-9D7674CB7921}|Plantilla\\Plantilla.csproj|c:\\users\\juan.lopeza\\desktop\\asp_plantilla\\plantilla_solution\\plantilla\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{88EA942D-2B5E-4933-943B-9D7674CB7921}|Plantilla\\Plantilla.csproj|solutionrelative:plantilla\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88EA942D-2B5E-4933-943B-9D7674CB7921}|Plantilla\\Plantilla.csproj|c:\\users\\juan.lopeza\\desktop\\asp_plantilla\\plantilla_solution\\plantilla\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88EA942D-2B5E-4933-943B-9D7674CB7921}|Plantilla\\Plantilla.csproj|solutionrelative:plantilla\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\juan.lopeza\\Desktop\\ASP_Plantilla\\Plantilla_Solution\\Plantilla\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Plantilla\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\juan.lopeza\\Desktop\\ASP_Plantilla\\Plantilla_Solution\\Plantilla\\Default.aspx.cs",
+              "RelativeToolTip": "Plantilla\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T18:14:38.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\juan.lopeza\\Desktop\\ASP_Plantilla\\Plantilla_Solution\\Plantilla\\Default.aspx",
+              "RelativeDocumentMoniker": "Plantilla\\Default.aspx",
+              "ToolTip": "C:\\Users\\juan.lopeza\\Desktop\\ASP_Plantilla\\Plantilla_Solution\\Plantilla\\Default.aspx",
+              "RelativeToolTip": "Plantilla\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-16T18:14:26.265Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
